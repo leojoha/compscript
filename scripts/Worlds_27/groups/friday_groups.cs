@@ -2,12 +2,12 @@
 #include "lib/_group_scorers.cs"
 
 #include "../lib/_constants.cs"
-#include "../lib/_long_room_staff.cs"
+#include "../lib/_side_room_staff.cs"
 
 # Change persons and board meetings
 
-Define("FMC1Overlap", And((EndTime() > 2027-07-23T10:20), (StartTime() < 2027-07-23T09:00)))
-Define("FMC23Overlap", And((EndTime() > 2027-07-23T15:20), (StartTime() < 2027-07-23T12:50)))
+Define("FMC1Overlap", And((EndTime() > 2027-07-23T09:00), (StartTime() < 2027-07-23T10:20)))
+Define("FMC23Overlap", And((EndTime() > 2027-07-23T12:50), (StartTime() < 2027-07-23T15:20)))
 
 AssignGroups(_222-r1,
              RoundOneAssignmentSets(_222, 2027-07-23),

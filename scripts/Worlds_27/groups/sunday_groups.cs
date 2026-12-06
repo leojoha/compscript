@@ -2,11 +2,11 @@
 #include "lib/_group_scorers.cs"
 
 #include "../lib/_constants.cs"
-#include "../lib/_long_room_staff.cs"
+#include "../lib/_side_room_staff.cs"
 
 # Change persons and board meetings
 
-Define("FourblindOverlap", And((EndTime() > 2027-07-25T09:45), (StartTime() < 2027-07-25T09:00)))
+Define("FourblindOverlap", And((EndTime() > 2027-07-25T09:00), (StartTime() < 2027-07-25T09:45)))
 
 AssignGroups(_minx-r1,
              RoundOneAssignmentSets(_minx, 2027-07-25),

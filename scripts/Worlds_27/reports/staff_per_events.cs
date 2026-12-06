@@ -1,4 +1,5 @@
-#include "lib/_constants.cs"
+#include "../lib/_constants.cs"
+
 Table(
   Sort(Events(), (Length(Persons(And(CompetingIn(), IsStaff()))) / Length(Persons(CompetingIn())))),
   [

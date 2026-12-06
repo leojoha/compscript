@@ -2,11 +2,11 @@
 #include "lib/_group_scorers.cs"
 
 #include "../lib/_constants.cs"
-#include "../lib/_long_room_staff.cs"
+#include "../lib/_side_room_staff.cs"
 
 # Change persons and board meetings
 
-Define("MultiOverlap", And((EndTime() > 2027-07-24T15:40), (StartTime() < 2027-07-24T14:20)))
+Define("MultiOverlap", And((EndTime() > 2027-07-24T14:20), (StartTime() < 2027-07-24T15:40)))
 
 AssignGroups(_skewb-r1,
              RoundOneAssignmentSets(_skewb, 2027-07-24),

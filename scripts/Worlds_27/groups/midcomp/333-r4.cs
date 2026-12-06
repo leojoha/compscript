@@ -1,5 +1,7 @@
 #include "../../lib/_constants.cs"
 
+# Double check odd/even on what stage
+
 AssignGroups(
     _333-r4,
     [

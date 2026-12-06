@@ -95,7 +95,7 @@ Define("FirstNameCluster",
          Tuple("Jake", "Jay"),
          Tuple("Jakob", "Jay"),
          Tuple("Jameson", "James"),
-         Tuple("Jan", "Joe")
+         Tuple("Jan", "Joe"),
          Tuple("Jason", "Aidan"),
          Tuple("Jayden", "Aidan"),
          Tuple("Jaylen", "Aidan"),

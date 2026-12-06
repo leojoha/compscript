@@ -1,7 +1,7 @@
 #include "../lib/_constants.cs"
 #include "../lib/_eligible_scramblers.cs"
 #include "../lib/_is_delegate.cs"
-#include "../_import.cs"
+#include "../import.cs"
 
 Define(
     "BasicConstraints",

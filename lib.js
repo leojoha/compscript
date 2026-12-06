@@ -21,7 +21,7 @@ function personalBest(person, evt, type='default') {
   if (matching.length == 0) {
     return null
   } else {
-    return new attemptResult.AttemptResult(matching[0].best, eventId)
+    return new attemptResult.AttemptResult(matching[0].value, eventId)
   }
 }
 
@@ -40,7 +40,7 @@ function allActivitiesForRoundId(competition, roundId) {
     .map((room) => room.activities
                        .map((activity) => activity.childActivities).flat()
                        .map((activity) => new groupLib.Group(activity, room, competition))).flat()
-    .filter(activity => activity.activityCode.group(null).id() === roundId)
+    .filter(activity => activity.activityCode.group(null).attempt(null).id() === roundId)
 }
 
 function allGroups(competition) {

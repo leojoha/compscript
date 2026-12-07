@@ -29,13 +29,13 @@ SetProperty(
         (StringProperty("staff-team-form") == "live-stream")
     ), LIVE_STREAM, true)
 
-    DeleteProperty(Persons(HasProperty(BOOTHS)), BOOTHS)
+DeleteProperty(Persons(HasProperty(BOOTHS)), BOOTHS)
 SetProperty(
     Persons(
         (StringProperty("staff-team-form") == "booths")
     ), BOOTHS, true)
 
-    DeleteProperty(Persons(HasProperty(STAGE_LEAD)), STAGE_LEAD)
+DeleteProperty(Persons(HasProperty(STAGE_LEAD)), STAGE_LEAD)
 SetProperty(
     Persons(
         (StringProperty("staff-team-form") == "stage-lead")

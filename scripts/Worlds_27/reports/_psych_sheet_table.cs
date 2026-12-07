@@ -8,3 +8,5 @@ Define(
     )
   )
 )
+
+PsychSheetTable(Persons(Registered()))

@@ -46,13 +46,4 @@ SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-runner", 5)
 SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-Delegate", 100)
 
 DeleteProperty(Persons(HasProperty(WCA_BOARD)), WCA_BOARD)
-SetProperty(Filter([2014PRID01, 2010THOM03, 2019JARM01, 2016CHAI03, 2016SILV08], Not(IsNull(Arg<Person>()))), WCA_BOARD, true)
-
-DeleteProperty(Persons(HasProperty(WCA_BOOTH)), WCA_BOOTH)
-SetProperty([2008CLEM01, 2013KLEM01], WCA_BOOTH, true)
-
-DeleteProperty(Persons(HasProperty(REG)), REG)
-SetProperty(
-    Persons(
-        (StringProperty("staff-team-form") == "registration")
-    ), REG, true)
+SetProperty(Filter([2014GULA02, 2013ARVI02, 2018SMIT42, 2016VEDM01, 2022HEXT01, 2016LOPE37], Not(IsNull(Arg<Person>()))), WCA_BOARD, true)

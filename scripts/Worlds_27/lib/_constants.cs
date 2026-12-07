@@ -4,6 +4,8 @@
 #define LIVE_STREAM "live-stream"
 #define STAGE_LEAD "stage-lead"
 #define SIDE_ROOM "side-room"
+#define BOOTHS "booths"
+#define UNOFFICIAL "unofficial"
 
 #define STAFF_TEAM "staff-team"
 #define SIDE_ROOM_TEAM "side-room-team"
@@ -37,5 +39,3 @@ Define("IsStaff", Or(BooleanProperty(DATAENTRY),
 
 # Other roles
 #define WCA_BOARD "wca-board"
-#define WCA_BOOTH "wca-booth"
-#define REG "registration"

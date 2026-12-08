@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_clock-r3)
+AssignFinals(_clock-r3)

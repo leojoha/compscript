@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_pyram-r3)
+AssignFinals(_pyram-r3)

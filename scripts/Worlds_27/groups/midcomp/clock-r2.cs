@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_clock-r2)
+AssignSemifinals(_clock-r2)

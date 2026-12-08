@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_444-r3)
+AssignFinals(_444-r3)

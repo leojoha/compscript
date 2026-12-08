@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_skewb-r2)
+AssignSemifinals(_skewb-r2)

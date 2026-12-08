@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_minx-r2)
+AssignRoAssignSemifinalsundTwo(_minx-r2)

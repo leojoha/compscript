@@ -66,6 +66,13 @@ Define("SemifinalAssignmentSets",
                       featured=true),
         AssignmentSet("Everyone", true, true)])
 
+Define("Semifinal333AssignmentSets",
+       [AssignmentSet("Top",
+                      (RoundPosition(PreviousRound({1, Round})) <= 4),
+                      In(HallA()),
+                      featured=true),
+        AssignmentSet("Everyone", true, true)])
+
 Define("FinalsAssignmentSets",
        [AssignmentSet("Evens", Even(RoundPosition(PreviousRound({1, Round}))), (Stage() == BLUE)),
         AssignmentSet("Odds", Not(Even(RoundPosition(PreviousRound({1, Round})))), (Stage() == YELLOW))])

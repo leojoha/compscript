@@ -1,2 +1,2 @@
 #include "../lib/_midcomp.cs"
-AssignRoundTwo(_555-r2)
+AssignSemifinals(_555-r2)

@@ -15,7 +15,7 @@ Define(
 Define(
   "EarlyAssignmentSets",
   [AssignmentSet("data", HasRole(DATAENTRY), (Stage() == YELLOW)),
-   AssignmentSet("commentators", BooleanProperty(LIVE_STREAM), (Stage() == BLUE)),
+   AssignmentSet("live-stream", BooleanProperty(LIVE_STREAM), (Stage() == BLUE)),
    AssignmentSet("wca-booth", BooleanProperty(WCA_BOOTH), (Stage() == PURPLE))])
 
 # Args:

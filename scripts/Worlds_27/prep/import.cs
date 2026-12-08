@@ -1,6 +1,6 @@
 #include "../lib/_constants.cs"
 
-# Change commentator to live stream everywhere
+# Update board
 
 ReadSpreadsheet("1hzt0qfEeZ5FPLdn5FPcVabWG1jo2iEWmUcbO6GWxQKA/edit?gid=443044322#gid=443044322", offset=2, sheetTitle="For CompScript_1 (do not touch)")
 

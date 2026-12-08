@@ -17,8 +17,9 @@ Define("Unavailable",
          Switch(
            {1, Person},
            [
-             Tuple(2015BURG02, [UnavailableBetween(2024-07-21T00:00, 2024-07-21T11:00)]),  # Brock Burgi
-             Tuple(2015PADG01, [UnavailableBetween(2024-07-19T20:53, 2024-07-20T20:52)])],  # Dalton Padgett
+             Tuple(2014GULA02, [UnavailableBetween(2027-07-23T13:30, 2024-07-21T14:30)]),  # Abdulla Gulab
+             Tuple(2009BONN01, [UnavailableBetween(2027-07-23T18:30, 2027-07-23T19:00),
+                                UnavailableBetween(2027-07-24T17:15, 2027-07-24T17:45)])],  # Pauline Bonnaudet
            defaultValue=[]),
          If(StaffingThursdayMulti(Arg<Person>()),
             [UnavailableBetween(2027-07-22T10:40, 2027-07-22T11:40), 

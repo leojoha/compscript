@@ -14,17 +14,14 @@ AssignGroups(_333oh-r1,
              Concat(DefaultScorers(2027-07-22, _333oh),
                     [ByFilters(CompetingIn(_555bf),
                                   FiveblindOverlap(Arg<Group>()), -20),
-                     ByFilters(BooleanProperty(WCA_BOARD), (GroupNumber() == 1), 10),
-                     ByFilters((Arg<Person>() == 2015KUCA01), (GroupNumber() == 1), 10)]))
+                     ByFilters(BooleanProperty(WCA_BOARD), (GroupNumber() == 1), 10)]))
 
 AssignGroups(_clock-r1,
              RoundOneAssignmentSets(_clock, 2027-07-22),
              Concat(DefaultScorers(2027-07-22, _clock),
                     [ByFilters(StaffingThursdayMulti(Arg<Person>()), (GroupNumber() < 3), 10),
                     ByFilters(Or(CompetingIn(_555bf),
-                                  StaffingThursdayMulti(Arg<Person>())), FiveblindOverlap(Arg<Group>()), -20),
-                     ByFilters(In(Arg<Person>(), [2005REYN01, 2007BARR01, 2011WELC01, 2004CHAN04, 2009HILD01]),
-                               (GroupNumber() < 4), 10)]))
+                                  StaffingThursdayMulti(Arg<Person>())), FiveblindOverlap(Arg<Group>()), -20)]))
 
 AssignGroups(_fto-r1,
              RoundOneAssignmentSets(_fto, 2027-07-22),

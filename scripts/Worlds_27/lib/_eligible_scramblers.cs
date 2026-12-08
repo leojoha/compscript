@@ -7,8 +7,8 @@ Define("ScrambleLimits",
         Tuple(_555, 1:30s),
         Tuple(_666, 2:45s),
         Tuple(_777, 4:15s),
-        Tuple(_sq1, 20s),
-        Tuple(_clock, 10s),
+        Tuple(_sq1, 25s),
+        Tuple(_clock, 12s),
         Tuple(_pyram, 8s),
         Tuple(_minx, 1:30s),
         Tuple(_skewb, 8s),
@@ -46,8 +46,6 @@ Define("EventsToScramblingEvents",
         Tuple(_444bf, _444),
         Tuple(_555bf, _555),
         Tuple(_fto, _fto)])
-
-# Fix "puzzles-to-scramble"
 
 Define("CanScramble",
        And(

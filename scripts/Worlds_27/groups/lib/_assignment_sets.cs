@@ -16,7 +16,7 @@ Define(
   "EarlyAssignmentSets",
   [AssignmentSet("data", HasRole(DATAENTRY), (Stage() == YELLOW)),
    AssignmentSet("live-stream", BooleanProperty(LIVE_STREAM), (Stage() == BLUE)),
-   AssignmentSet("wca-booth", BooleanProperty(WCA_BOOTH), (Stage() == PURPLE))])
+   AssignmentSet("booths", BooleanProperty(BOOTHS), (Stage() == PURPLE))])
 
 # Args:
 # 1: Event
@@ -69,7 +69,7 @@ Define("SemifinalAssignmentSets",
 Define("Semifinal333AssignmentSets",
        [AssignmentSet("Top",
                       (RoundPosition(PreviousRound({1, Round})) <= 4),
-                      In(HallA()),
+                      In(Stage(), HallA()),
                       featured=true),
         AssignmentSet("Everyone", true, true)])
 

@@ -39,3 +39,4 @@ Define("IsStaff", Or(BooleanProperty(DATAENTRY),
 
 # Other roles
 #define WCA_BOARD "wca-board"
+#define ORGANIZER "organizer"

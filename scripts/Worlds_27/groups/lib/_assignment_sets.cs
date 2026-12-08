@@ -47,17 +47,10 @@ Define("RoundOneAssignmentSets",
          EarlyAssignmentSets(),
          StaffAssignmentSets({1, Event}, {2, Date}),
          EveryoneAssignmentSets()))
-
-Define("RoundTwoAssignmentSets",
-       [AssignmentSet("Top",
-                      (RoundPosition(PreviousRound({1, Round})) <= 4),
-                      And(In(Stage(), HallA()), (GroupNumber() == 5)),
-                      featured=true),
-        AssignmentSet("Five", (RoundPosition(PreviousRound({1, Round})) <= 80), (GroupNumber() == 5)),
-        AssignmentSet("Four", (RoundPosition(PreviousRound({1, Round})) <= 160), (GroupNumber() == 4)),
-        AssignmentSet("Three", (RoundPosition(PreviousRound({1, Round})) <= 240), (GroupNumber() == 3)),
-        AssignmentSet("Two", (RoundPosition(PreviousRound({1, Round})) <= 320), (GroupNumber() == 2)),
-        AssignmentSet("One", (RoundPosition(PreviousRound({1, Round})) <= 400), (GroupNumber() == 1))])
+         
+Define(
+  "RoundTwoAssignmentSets",
+  [AssignmentSet("Everyone", true, true)])
 
 Define("SemifinalAssignmentSets",
        [AssignmentSet("Top",

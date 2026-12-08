@@ -7,6 +7,7 @@ Define("AssignRoundTwo",
                     DefaultScorers(Date(RoundStartTime({1, Round})),
                                    EventForRound({1, Round})),
                      stationRules=[]))
+                     
 Define("AssignSemifinals",
        AssignGroups({1, Round},
                     SemifinalAssignmentSets({1, Round}),

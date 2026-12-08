@@ -2,7 +2,8 @@
 
 # Update board
 
-ReadSpreadsheet("1hzt0qfEeZ5FPLdn5FPcVabWG1jo2iEWmUcbO6GWxQKA/edit?gid=443044322#gid=443044322", offset=2, sheetTitle="For CompScript_1 (do not touch)")
+
+ReadSpreadsheet("1hzt0qfEeZ5FPLdn5FPcVabWG1jo2iEWmUcbO6GWxQKA", offset=2, sheetTitle="For CompScript_1 (do not touch)")
 
 # Set some derived properties.
 DeleteRole(Persons(HasRole(DATAENTRY)), DATAENTRY)
@@ -34,6 +35,12 @@ SetProperty(
     Persons(
         (StringProperty("staff-team-form") == "booths")
     ), BOOTHS, true)
+
+DeleteProperty(Persons(HasProperty(ORGANIZER)), ORGANIZER)
+SetProperty(
+    Persons(
+        (StringProperty("staff-team-form") == "organizer")
+    ), ORGANIZER, true)
 
 DeleteProperty(Persons(HasProperty(STAGE_LEAD)), STAGE_LEAD)
 SetProperty(

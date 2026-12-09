@@ -1,7 +1,5 @@
 #include "../../lib/_eligible_scramblers.cs"
 
-# If we do not want someone, e.g., Not(And((Name() == "Rachel Feran"), In({1, Event}, [_222, _333, _333oh, _pyram, _skewb])))
-
 Define("EligibleRunner", true)
 
 Define("Judges", Job("judge", 10,

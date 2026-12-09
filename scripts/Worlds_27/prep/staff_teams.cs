@@ -1,7 +1,7 @@
 #include "../lib/_constants.cs"
 #include "../lib/_eligible_scramblers.cs"
 #include "../lib/_is_delegate.cs"
-#include "../import.cs"
+#include "import.cs"
 
 Define(
     "BasicConstraints",
@@ -52,8 +52,12 @@ Define(
 
 DeleteProperty(Persons(HasProperty(STAFF_TEAM)), STAFF_TEAM)
 
+# Change number of staff per team
+
 Cluster(
-    STAFF_TEAM, 10, Persons(BooleanProperty(STAGE_STAFF)),
+    STAFF_TEAM, 10, Persons(Or(
+        BooleanProperty(STAGE_STAFF),
+        BooleanProperty(STAGE_LEAD))),
     StringProperty("staff-team-id"),
     Concat(
       BasicConstraints(),

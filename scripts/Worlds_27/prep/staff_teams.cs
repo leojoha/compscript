@@ -55,7 +55,7 @@ DeleteProperty(Persons(HasProperty(STAFF_TEAM)), STAFF_TEAM)
 # Change number of staff per team
 
 Cluster(
-    STAFF_TEAM, 19, Persons(Or(
+    STAFF_TEAM, 10, Persons(Or(
         BooleanProperty(STAGE_STAFF),
         BooleanProperty(STAGE_LEAD))),
     StringProperty("staff-team-id"),

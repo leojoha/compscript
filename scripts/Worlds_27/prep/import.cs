@@ -2,7 +2,6 @@
 
 # Update board
 
-
 ReadSpreadsheet("1hzt0qfEeZ5FPLdn5FPcVabWG1jo2iEWmUcbO6GWxQKA", offset=2, sheetTitle="For CompScript_1 (do not touch)")
 
 # Set some derived properties.

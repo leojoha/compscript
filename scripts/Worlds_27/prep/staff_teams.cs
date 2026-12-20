@@ -7,7 +7,7 @@ Define(
     "BasicConstraints",
     [
       BalanceConstraint("Num Events", Length(RegisteredEvents()), 0.2),
-      LimitConstraint("Stage Leads", HasProperty(STAGE_LEAD), 2, 10),
+      LimitConstraint("Stage Leads", HasProperty(STAGE_LEAD), 3, 10),
       BalanceConstraint("delegate", IsDelegate(), 1)
     ])
 
@@ -57,7 +57,8 @@ DeleteProperty(Persons(HasProperty(STAFF_TEAM)), STAFF_TEAM)
 Cluster(
     STAFF_TEAM, 10, Persons(Or(
         BooleanProperty(STAGE_STAFF),
-        BooleanProperty(STAGE_LEAD))),
+        BooleanProperty(STAGE_LEAD),
+        BooleanProperty(SIDE_ROOM_TEAM))),
     StringProperty("staff-team-id"),
     Concat(
       BasicConstraints(),
@@ -74,5 +75,5 @@ SetProperty(
         (StringProperty("staff-team-form") == "side-room")
     ), SIDE_ROOM_TEAM, 1)
 
-"Side room team 1"
+"Side room team"
 All(1, Persons((NumberProperty(SIDE_ROOM_TEAM) == 1)))

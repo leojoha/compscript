@@ -41,15 +41,15 @@ SetProperty(
         (StringProperty("staff-team-form") == "organizer")
     ), ORGANIZER, true)
 
-DeleteProperty(Persons(HasProperty(STAGE_LEAD)), STAGE_LEAD)
+DeleteProperty(Persons(HasProperty(DELEGATE)), DELEGATE)
 SetProperty(
     Persons(
-        (StringProperty("staff-team-form") == "stage-lead")
-    ), STAGE_LEAD, true)
-SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-judge", 5)
-SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-scrambler", 5)
-SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-runner", 5)
-SetProperty(Persons(BooleanProperty(STAGE_LEAD)), "percent-Delegate", 100)
+        (StringProperty("staff-team-form") == "delegate")
+    ), DELEGATE, true)
+SetProperty(Persons(BooleanProperty(DELEGATE)), "percent-judge", 5)
+SetProperty(Persons(BooleanProperty(DELEGATE)), "percent-scrambler", 5)
+SetProperty(Persons(BooleanProperty(DELEGATE)), "percent-runner", 5)
+SetProperty(Persons(BooleanProperty(DELEGATE)), "percent-Delegate", 100)
 
 DeleteProperty(Persons(HasProperty(WCA_BOARD)), WCA_BOARD)
 SetProperty(Filter([2014GULA02, 2013ARVI02, 2018SMIT42, 2016VEDM01, 2022HEXT01, 2016LOPE37], Not(IsNull(Arg<Person>()))), WCA_BOARD, true)

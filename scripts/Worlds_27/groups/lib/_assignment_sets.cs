@@ -26,7 +26,7 @@ Define(
   Flatten(Map(
     Stages(),
     [AssignmentSet(("stage-leads-" + Arg<String>()),
-                   And(BooleanProperty(STAGE_LEAD),
+                   And(BooleanProperty(DELEGATE),
                        (AssignedStage(Arg<Person>(), {2, Date}) == Arg<String>())),
                    (Stage() == Arg<String>())),
      AssignmentSet(("scramblers-" + Arg<String>()),

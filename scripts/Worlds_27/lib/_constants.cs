@@ -2,7 +2,7 @@
 #define DATAENTRY "staff-dataentry"
 #define STAGE_STAFF "stage-staff"
 #define LIVE_STREAM "live-stream"
-#define STAGE_LEAD "stage-lead"
+#define DELEGATE "delegate"
 #define SIDE_ROOM "side-room"
 #define BOOTHS "booths"
 #define UNOFFICIAL "unofficial"
@@ -34,7 +34,7 @@ Define("IsStaff", Or(BooleanProperty(DATAENTRY),
                      BooleanProperty(STAGE_STAFF),
                      BooleanProperty(LIVE_STREAM),
                      BooleanProperty(SIDE_ROOM),
-                     BooleanProperty(STAGE_LEAD),
+                     BooleanProperty(DELEGATE),
                      HasRole("organizer")))
 
 # Other roles

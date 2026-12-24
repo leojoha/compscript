@@ -1,14 +1,13 @@
 #include "../lib/_constants.cs"
 #include "../lib/_eligible_scramblers.cs"
-#include "../lib/_is_delegate.cs"
 #include "import.cs"
 
 Define(
     "BasicConstraints",
     [
       BalanceConstraint("Num Events", Length(RegisteredEvents()), 0.2),
-      LimitConstraint("Stage Leads", HasProperty(STAGE_LEAD), 3, 10),
-      BalanceConstraint("delegate", IsDelegate(), 1)
+      LimitConstraint("Stage Leads", HasProperty(DELEGATE), 3, 10),
+      BalanceConstraint("delegate", HasProperty(DELEGATE), 1)
     ])
 
 Define(
@@ -57,7 +56,7 @@ DeleteProperty(Persons(HasProperty(STAFF_TEAM)), STAFF_TEAM)
 Cluster(
     STAFF_TEAM, 10, Persons(Or(
         BooleanProperty(STAGE_STAFF),
-        BooleanProperty(STAGE_LEAD),
+        BooleanProperty(DELEGATE),
         BooleanProperty(SIDE_ROOM_TEAM))),
     StringProperty("staff-team-id"),
     Concat(

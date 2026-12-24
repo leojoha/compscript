@@ -5,4 +5,5 @@ Table(
   [
     Column("Name", Name()),
     Column("WCA ID", WcaId()),
-    Column("Country", Country())])
+    Column("Country", Country()),
+    Column("WCA Profile", "WCA Profile", WcaLink())])
